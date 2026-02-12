@@ -1,0 +1,119 @@
+/* Base App */
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  font-family: "Segoe UI", sans-serif;
+  transition: 0.4s ease;
+}
+
+/* Dark Mode */
+.app.dark {
+  background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+/* Glass Card */
+.glass-card {
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.2);
+  padding: 40px;
+  border-radius: 20px;
+  width: 380px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  transition: 0.4s ease;
+}
+
+.app.dark .glass-card {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Counter Display */
+.counter-display {
+  font-size: 70px;
+  font-weight: bold;
+  text-align: center;
+  margin: 30px 0;
+  transition: transform 0.2s ease;
+}
+
+.counter-display:active {
+  transform: scale(1.1);
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.increment {
+  background: #00c853;
+  color: white;
+}
+
+.increment:hover {
+  background: #00b248;
+  transform: scale(1.05);
+}
+
+.decrement {
+  background: #d50000;
+  color: white;
+}
+
+.decrement:hover {
+  background: #b71c1c;
+  transform: scale(1.05);
+}
+
+.reset {
+  background: #2962ff;
+  color: white;
+}
+
+.reset:hover {
+  background: #0039cb;
+  transform: scale(1.05);
+}
+
+button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+/* Toggle Button */
+.toggle-btn {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Message */
+.message {
+  text-align: center;
+  color: #ff5252;
+  font-size: 14px;
+}
